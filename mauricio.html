@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Os Maiores Inventores do Mundo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #fff;
+            text-align: center;
+            padding: 2.5rem 1rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .grid-inventores {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .card h2 {
+            color: #1e3c72;
+            font-size: 1.5rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .card .invenacao {
+            font-weight: bold;
+            color: #e67e22;
+            margin-bottom: 0.8rem;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #1e3c72;
+            color: #fff;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Os Maiores Inventores do Mundo</h1>
+        <p>Mentes brilhantes que mudaram o curso da história e a forma como vivemos.</p>
+    </header>
+
+    <div class="container">
+        <div class="grid-inventores">
+
+            <div class="card">
+                <h2>Nikola Tesla</h2>
+                <div class="invenacao">Corrente Alternada (CA) e Rádio</div>
+                <p>Pionense fundamental no campo do eletromagnetismo, Tesla desenvolveu o sistema de corrente alternada que fornece eletricidade para o mundo até hoje.</p>
+            </div>
+
+            <div class="card">
+                <h2>Thomas Edison</h2>
+                <div class="invenacao">Lâmpada Incandescente e Fonógrafo</div>
+                <p>Um dos inventores mais prolíficos da história, registrou mais de 1.000 patentes e revolucionou a iluminação pública e a gravação de som.</p>
+            </div>
+
+            <div class="card">
+                <h2>Santos Dumont</h2>
+                <div class="invenacao">Avião (14-Bis) e Dirigíveis</div>
+                <p>Pioneiro da aviação mundial, realizou o primeiro voo homologado de um objeto mais pesado que o ar sem auxílio de rampas de lançamento.</p>
+            </div>
+
+            <div class="card">
+                <h2>Alexander Graham Bell</h2>
+                <div class="invenacao">Telefone</div>
+                <p>Patenteou o primeiro telefone prático, transformando para sempre as comunicações à distância em todo o planeta.</p>
+            </div>
+
+            <div class="card">
+                <h2>Ada Lovelace</h2>
+                <div class="invenacao">Primeiro Algoritmo da História</div>
+                <p>Matemática inglesa reconhecida por escrever o primeiro algoritmo a ser processado por uma máquina, tornando-se a primeira programadora do mundo.</p>
+            </div>
+
+            <div class="card">
+                <h2>Tim Berners-Lee</h2>
+                <div class="invenacao">World Wide Web (WWW)</div>
+                <p>Cientista da computação que inventou a teia mundial de computadores (a Web) em 1989, conectando a humanidade como nunca antes.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Galeria dos Grandes Inventores</p>
+    </footer>
+
+</body>
+</html>
